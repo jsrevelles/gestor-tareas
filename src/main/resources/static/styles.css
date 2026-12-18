@@ -1,0 +1,37 @@
+:root {
+  --azul: #2563eb;
+  --gris: #6b7280;
+  --borde: #e5e7eb;
+  --rojo: #dc2626;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+body { margin: 0; background: #f9fafb; color: #111827; }
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 2rem; background: white; border-bottom: 1px solid var(--borde);
+}
+h1 { font-size: 1.4rem; margin: 0; }
+main { max-width: 800px; margin: 1.5rem auto; padding: 0 1rem; }
+.card { background: white; border: 1px solid var(--borde); border-radius: 8px; padding: 1rem 1.5rem; }
+form { display: grid; gap: .6rem; }
+.row { display: flex; gap: 1rem; flex-wrap: wrap; }
+label { display: flex; flex-direction: column; font-size: .85rem; color: var(--gris); gap: .2rem; }
+input, textarea, select, button { font: inherit; padding: .4rem .6rem; border: 1px solid var(--borde); border-radius: 6px; }
+button { background: var(--azul); color: white; border: none; cursor: pointer; }
+button:disabled { opacity: .4; cursor: default; }
+button.secundario { background: white; color: var(--gris); border: 1px solid var(--borde); }
+#task-list { list-style: none; padding: 0; display: grid; gap: .5rem; }
+.task {
+  background: white; border: 1px solid var(--borde); border-radius: 8px; padding: .8rem 1rem;
+  display: flex; justify-content: space-between; gap: 1rem;
+}
+.task.completada .titulo { text-decoration: line-through; color: var(--gris); }
+.titulo { font-weight: 600; }
+.meta { font-size: .8rem; color: var(--gris); margin-top: .2rem; }
+.vencida { color: var(--rojo); font-weight: 600; }
+.etiqueta { display: inline-block; padding: 0 .4rem; border-radius: 4px; background: #eef2ff; color: var(--azul); font-size: .75rem; }
+.prioridad-alta { background: #fee2e2; color: var(--rojo); }
+.acciones { display: flex; gap: .4rem; align-items: start; }
+.muted { color: var(--gris); font-weight: normal; font-size: .9rem; }
+.error { color: var(--rojo); margin: 0; }
+.pager { display: flex; gap: 1rem; align-items: center; justify-content: center; margin: 1rem 0; }

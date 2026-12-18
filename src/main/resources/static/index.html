@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestor de tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Gestor de tareas</h1>
+    <label>Usuario
+      <select id="user-filter">
+        <option value="">Todos</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Nueva tarea</h2>
+      <form id="task-form">
+        <input id="title" name="title" placeholder="Título" required maxlength="120">
+        <textarea id="description" name="description" placeholder="Descripción (opcional)" rows="2"></textarea>
+        <div class="row">
+          <label>Prioridad
+            <select id="priority" name="priority">
+              <option value="baja">Baja</option>
+              <option value="media" selected>Media</option>
+              <option value="alta">Alta</option>
+            </select>
+          </label>
+          <label>Fecha límite
+            <input id="due_date" name="due_date" type="date">
+          </label>
+          <label>Asignada a
+            <select id="user_id" name="user_id">
+              <option value="">Sin asignar</option>
+            </select>
+          </label>
+        </div>
+        <button type="submit">Añadir tarea</button>
+        <p id="form-error" class="error" hidden></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Tareas <span id="total" class="muted"></span></h2>
+      <ul id="task-list"></ul>
+      <nav class="pager">
+        <button id="prev" type="button">Anterior</button>
+        <span id="page-info"></span>
+        <button id="next" type="button">Siguiente</button>
+      </nav>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
